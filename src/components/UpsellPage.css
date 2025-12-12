@@ -1,0 +1,296 @@
+.upsell-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 0 60px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top Bar */
+.top-bar {
+    background: rgba(0, 230, 118, 0.08);
+    color: var(--neon-green);
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(0, 230, 118, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 30px;
+    padding: 0 24px;
+    margin-top: 30px;
+}
+
+/* Remove old grid styles via overrides or just deleting them by replacing file */
+/* Hero Typography Refined */
+.hero-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #fff;
+    letter-spacing: -0.02em;
+    text-align: center;
+    max-width: 90%;
+}
+
+@media (max-width: 600px) {
+    .hero-title {
+        font-size: 1.6rem;
+    }
+}
+
+/* Compact Progress Box */
+.progress-box-compact {
+    background: transparent;
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 0;
+}
+
+/* Hide text labels as requested */
+.progress-label-hidden {
+    display: none;
+}
+
+.progress-track-compact {
+    height: 10px;
+    background: #2a2a2a;
+    border-radius: 6px;
+    overflow: hidden;
+    width: 100%;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.progress-fill-compact {
+    height: 100%;
+    background: linear-gradient(90deg, #00E676, #00c86b);
+    border-radius: 6px;
+    box-shadow: 0 0 12px rgba(0, 230, 118, 0.6);
+    transition: width 0.1s linear;
+}
+
+.progress-ring-compact {
+    position: relative;
+    width: 60px;
+    height: 60px;
+}
+
+/* Video Player */
+.video-container {
+    position: relative;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 230, 118, 0.2);
+    box-shadow: 0 0 50px rgba(0, 230, 118, 0.08);
+    overflow: hidden;
+    aspect-ratio: 16/9;
+    background: #000;
+    max-width: 800px;
+}
+
+.video-container.playing {
+    border-color: #00E676;
+    box-shadow: 0 0 60px rgba(0, 230, 118, 0.15);
+}
+
+.video-caption {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* CTA Area */
+.cta-area {
+    margin-top: 25px;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.scarcity-note {
+    font-size: 0.75rem;
+    color: #ff5252;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.main-cta {
+    width: 100%;
+    background: linear-gradient(90deg, #00E676 0%, #00c86b 100%);
+    color: #050505;
+    font-weight: 800;
+    padding: 22px 30px;
+    font-size: 1.15rem;
+    border-radius: 50px;
+    box-shadow: 0 10px 40px rgba(0, 230, 118, 0.2), inset 0 0 18px rgba(0, 230, 118, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    line-height: 1.2;
+}
+
+.main-cta span {
+    pointer-events: none;
+}
+
+.main-cta:disabled {
+    background: #1b1b1b;
+    color: #555;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.main-cta:not(:disabled):hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(0, 230, 118, 0.3);
+}
+
+.cta-timer {
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: 4px;
+    opacity: 0.8;
+    display: block;
+}
+
+.guarantee-text {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #666;
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.secondary-cta {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+    color: #444;
+    font-size: 0.85rem;
+    text-decoration: underline;
+    transition: color 0.2s;
+    background: transparent;
+    padding: 5px;
+}
+
+.secondary-cta:hover {
+    color: #888;
+}
+
+.trust-badges {
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    color: #444;
+    text-align: center;
+    line-height: 1.6;
+    width: 100%;
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 5, 5, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content {
+    background: #111;
+    border: 1px solid #333;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 440px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.8);
+    animation: slideUp 0.4s ease-out;
+}
+
+.modal-title {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.modal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.btn-primary {
+    background: var(--neon-green);
+    color: #000;
+    padding: 14px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 20px rgba(0, 230, 118, 0.2);
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #333;
+    color: #888;
+    padding: 14px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+    border-color: #555;
+    color: #fff;
+}
